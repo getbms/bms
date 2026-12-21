@@ -16,7 +16,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2  # subosito/flutter-action@v2
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc  # subosito/flutter-action@v2
         with:
           flutter-version: '3.44.2'
           channel: stable
@@ -44,7 +44,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2  # subosito/flutter-action@v2
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc  # subosito/flutter-action@v2
         with:
           flutter-version: '3.44.2'
           channel: stable
@@ -94,7 +94,7 @@ jobs:
           mv BMS-windows.zip "BMS-windows-${{ steps.tag.outputs.name }}.zip"
           mv BMS-macos.zip "BMS-macos-${{ steps.tag.outputs.name }}.zip"
 
-      - uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3  # softprops/action-gh-release@v3.0.4
+      - uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5  # softprops/action-gh-release@v3.0.6
         with:
           tag_name: ${{ steps.tag.outputs.name }}
           name: ${{ steps.tag.outputs.name }}
